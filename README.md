@@ -3,8 +3,7 @@
 ## 👨‍💻 Sobre mim
 - 🎓 Técnico em Informática e atualmente estudante de **Análise e Desenvolvimento de Sistemas (ADS)**  
 - 💻 Experiência em **JavaScript, React, Next.js, Node.js e PostgreSQL**  
-- 🚀 Desenvolvendo projetos pessoais e acadêmicos, incluindo:  
-  - Plataforma de cursos em **Laravel** e **Next.js**  
+- 🚀 Desenvolvendo projetos pessoais e acadêmicos, incluindo:    
   - Chatbot vocacional **FIPIA** em **Next.js**  
 
 ## 🌍 Idiomas
@@ -24,7 +23,6 @@
 - 🎓 IT Technician and currently studying **Systems Analysis and Development (ADS)**  
 - 💻 Skilled in **JavaScript, React, Next.js, Node.js, and PostgreSQL**  
 - 🚀 Working on personal and academic projects, including:  
-  - Course platform using **Laravel** and **Next.js**  
   - Vocational chatbot **FIPIA** built with **Next.js**  
 
 ## 🌍 Languages
